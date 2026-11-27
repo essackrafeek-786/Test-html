@@ -1,8 +1,8 @@
 pipeline { 
     agent none 
     stages { 
-        stage('Built') { 
-            agent { label 'Built' } 
+        stage('Build') { 
+            agent { label 'Build' } 
             steps { 
                 deleteDir() 
                 // 1. Check out your active "Test-html" repository
